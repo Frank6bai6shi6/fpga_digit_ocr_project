@@ -1,0 +1,11 @@
+﻿digit,upper_horizontal_transitions,lower_horizontal_transitions,middle_vertical_transitions,upper_left_pixels,upper_right_pixels,upper_side_bias,lower_left_pixels,lower_right_pixels,lower_side_bias,feature_vector
+0,4,4,4,18,18,balanced,18,18,balanced,"(4,4,4,0,0)"
+1,2,2,0,0,18,right,0,18,right,"(2,2,0,2,2)"
+2,2,2,6,0,18,right,18,0,left,"(2,2,6,2,1)"
+3,2,2,6,0,18,right,0,18,right,"(2,2,6,2,2)"
+4,4,2,2,18,18,balanced,0,18,right,"(4,2,2,0,2)"
+5,2,2,6,18,0,left,0,18,right,"(2,2,6,1,2)"
+6,2,4,6,18,0,left,18,18,balanced,"(2,4,6,1,0)"
+7,2,2,2,0,18,right,0,18,right,"(2,2,2,2,2)"
+8,4,4,6,18,18,balanced,18,18,balanced,"(4,4,6,0,0)"
+9,4,2,6,18,18,balanced,0,18,right,"(4,2,6,0,2)"

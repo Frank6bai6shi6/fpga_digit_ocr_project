@@ -1,0 +1,25 @@
+﻿file,digit,variant,feature,predicted,is_correct
+D:\Desktop\fpga_digit_ocr_project\data\augmented_images\digit_0_noise_heavy.pgm,0,noise_heavy,"(6, 10, 6, 2, 2)",invalid,False
+D:\Desktop\fpga_digit_ocr_project\data\augmented_images\digit_0_noise_light.pgm,0,noise_light,"(4, 4, 8, 0, 0)",invalid,False
+D:\Desktop\fpga_digit_ocr_project\data\augmented_images\digit_1_noise_heavy.pgm,1,noise_heavy,"(8, 2, 6, 2, 2)",invalid,False
+D:\Desktop\fpga_digit_ocr_project\data\augmented_images\digit_2_center_occlusion.pgm,2,center_occlusion,"(2, 2, 4, 2, 1)",invalid,False
+D:\Desktop\fpga_digit_ocr_project\data\augmented_images\digit_2_noise_heavy.pgm,2,noise_heavy,"(6, 6, 8, 2, 1)",invalid,False
+D:\Desktop\fpga_digit_ocr_project\data\augmented_images\digit_2_noise_light.pgm,2,noise_light,"(4, 2, 6, 2, 1)",invalid,False
+D:\Desktop\fpga_digit_ocr_project\data\augmented_images\digit_3_center_occlusion.pgm,3,center_occlusion,"(2, 2, 4, 2, 2)",invalid,False
+D:\Desktop\fpga_digit_ocr_project\data\augmented_images\digit_3_noise_heavy.pgm,3,noise_heavy,"(4, 2, 6, 2, 2)",invalid,False
+D:\Desktop\fpga_digit_ocr_project\data\augmented_images\digit_3_noise_light.pgm,3,noise_light,"(2, 2, 8, 2, 2)",invalid,False
+D:\Desktop\fpga_digit_ocr_project\data\augmented_images\digit_4_center_occlusion.pgm,4,center_occlusion,"(4, 2, 0, 0, 2)",invalid,False
+D:\Desktop\fpga_digit_ocr_project\data\augmented_images\digit_4_noise_heavy.pgm,4,noise_heavy,"(6, 8, 6, 1, 2)",invalid,False
+D:\Desktop\fpga_digit_ocr_project\data\augmented_images\digit_4_noise_light.pgm,4,noise_light,"(4, 2, 4, 0, 2)",invalid,False
+D:\Desktop\fpga_digit_ocr_project\data\augmented_images\digit_5_center_occlusion.pgm,5,center_occlusion,"(2, 2, 4, 1, 2)",invalid,False
+D:\Desktop\fpga_digit_ocr_project\data\augmented_images\digit_5_noise_heavy.pgm,5,noise_heavy,"(4, 2, 10, 1, 2)",invalid,False
+D:\Desktop\fpga_digit_ocr_project\data\augmented_images\digit_5_noise_light.pgm,5,noise_light,"(4, 4, 6, 1, 2)",invalid,False
+D:\Desktop\fpga_digit_ocr_project\data\augmented_images\digit_6_center_occlusion.pgm,6,center_occlusion,"(2, 4, 4, 1, 0)",invalid,False
+D:\Desktop\fpga_digit_ocr_project\data\augmented_images\digit_6_noise_heavy.pgm,6,noise_heavy,"(4, 4, 8, 1, 0)",invalid,False
+D:\Desktop\fpga_digit_ocr_project\data\augmented_images\digit_6_noise_light.pgm,6,noise_light,"(2, 6, 8, 1, 2)",invalid,False
+D:\Desktop\fpga_digit_ocr_project\data\augmented_images\digit_7_noise_heavy.pgm,7,noise_heavy,"(2, 4, 4, 2, 2)",invalid,False
+D:\Desktop\fpga_digit_ocr_project\data\augmented_images\digit_8_center_occlusion.pgm,8,center_occlusion,"(4, 4, 4, 0, 0)",0,False
+D:\Desktop\fpga_digit_ocr_project\data\augmented_images\digit_8_noise_heavy.pgm,8,noise_heavy,"(10, 4, 8, 2, 0)",invalid,False
+D:\Desktop\fpga_digit_ocr_project\data\augmented_images\digit_8_noise_light.pgm,8,noise_light,"(6, 4, 6, 2, 0)",invalid,False
+D:\Desktop\fpga_digit_ocr_project\data\augmented_images\digit_9_center_occlusion.pgm,9,center_occlusion,"(4, 2, 4, 0, 2)",invalid,False
+D:\Desktop\fpga_digit_ocr_project\data\augmented_images\digit_9_noise_heavy.pgm,9,noise_heavy,"(6, 2, 10, 2, 2)",invalid,False
